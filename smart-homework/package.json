@@ -1,0 +1,44 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01//EN" "http://www.w3.org/TR/html4/strict.dtd">
+<html>
+<head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta http-equiv="Content-Style-Type" content="text/css">
+  <title></title>
+  <meta name="Generator" content="Cocoa HTML Writer">
+  <meta name="CocoaVersion" content="2685.5">
+  <style type="text/css">
+    p.p1 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #d4d4d4; -webkit-text-stroke: #d4d4d4}
+    p.p2 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #c27e65; -webkit-text-stroke: #c27e65}
+    p.p3 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #8cd3fe; -webkit-text-stroke: #8cd3fe}
+    p.p4 {margin: 0.0px 0.0px 0.0px 0.0px; font: 14.0px Menlo; color: #cacaca; -webkit-text-stroke: #cacaca}
+    span.s1 {font-kerning: none; background-color: #171818}
+    span.s2 {font-kerning: none; color: #cacaca; background-color: #171818; -webkit-text-stroke: 0px #cacaca}
+    span.s3 {font-kerning: none; color: #8cd3fe; background-color: #171818; -webkit-text-stroke: 0px #8cd3fe}
+    span.s4 {font-kerning: none; color: #d4d4d4; background-color: #171818; -webkit-text-stroke: 0px #d4d4d4}
+    span.s5 {font-kerning: none; color: #c27e65; background-color: #171818; -webkit-text-stroke: 0px #c27e65}
+  </style>
+</head>
+<body>
+<p class="p1"><span class="s1">{</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">  </span></span><span class="s3">"name"</span><span class="s4">:</span><span class="s2"> </span><span class="s1">"smart-homework"</span><span class="s4">,</span></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">  </span></span><span class="s1">"private"</span><span class="s4">:</span><span class="s2"> </span><span class="s5">true</span><span class="s4">,</span></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">  </span></span><span class="s1">"version"</span><span class="s4">:</span><span class="s2"> </span><span class="s5">"1.0.0"</span><span class="s4">,</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">  </span></span><span class="s3">"type"</span><span class="s4">:</span><span class="s2"> </span><span class="s1">"module"</span><span class="s4">,</span></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">  </span></span><span class="s1">"scripts"</span><span class="s4">:</span><span class="s2"> </span><span class="s4">{</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">"dev"</span><span class="s4">:</span><span class="s2"> </span><span class="s1">"vite"</span><span class="s4">,</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">"build"</span><span class="s4">:</span><span class="s2"> </span><span class="s1">"vite build"</span><span class="s4">,</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">"preview"</span><span class="s4">:</span><span class="s2"> </span><span class="s1">"vite preview"</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span></span><span class="s4">},</span></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">  </span></span><span class="s1">"dependencies"</span><span class="s4">:</span><span class="s2"> </span><span class="s4">{</span></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">"firebase"</span><span class="s4">:</span><span class="s2"> </span><span class="s5">"^10.8.0"</span><span class="s4">,</span></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">"lucide-react"</span><span class="s4">:</span><span class="s2"> </span><span class="s5">"^0.344.0"</span><span class="s4">,</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">"react"</span><span class="s4">:</span><span class="s2"> </span><span class="s1">"^18.2.0"</span><span class="s4">,</span></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">"react-dom"</span><span class="s4">:</span><span class="s2"> </span><span class="s5">"^18.2.0"</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span></span><span class="s4">},</span></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">  </span></span><span class="s1">"devDependencies"</span><span class="s4">:</span><span class="s2"> </span><span class="s4">{</span></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">"@vitejs/plugin-react"</span><span class="s4">:</span><span class="s2"> </span><span class="s5">"^4.2.1"</span><span class="s4">,</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">"vite"</span><span class="s4">:</span><span class="s2"> </span><span class="s1">"^5.1.4"</span></p>
+<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span></span><span class="s4">}</span></p>
+<p class="p1"><span class="s1">}</span></p>
+</body>
+</html>
