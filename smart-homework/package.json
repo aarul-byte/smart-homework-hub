@@ -33,11 +33,9 @@
 <p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">"firebase"</span><span class="s4">:</span><span class="s2"> </span><span class="s5">"^10.8.0"</span><span class="s4">,</span></p>
 <p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">"lucide-react"</span><span class="s4">:</span><span class="s2"> </span><span class="s5">"^0.344.0"</span><span class="s4">,</span></p>
 <p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">"react"</span><span class="s4">:</span><span class="s2"> </span><span class="s1">"^18.2.0"</span><span class="s4">,</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">"react-dom"</span><span class="s4">:</span><span class="s2"> </span><span class="s5">"^18.2.0"</span></p>
-<p class="p4"><span class="s1"><span class="Apple-converted-space">  </span></span><span class="s4">},</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">  </span></span><span class="s1">"devDependencies"</span><span class="s4">:</span><span class="s2"> </span><span class="s4">{</span></p>
-<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">"@vitejs/plugin-react"</span><span class="s4">:</span><span class="s2"> </span><span class="s5">"^4.2.1"</span><span class="s4">,</span></p>
-<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">"vite"</span><span class="s4">:</span><span class="s2"> </span><span class="s1">"^5.1.4"</span></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">"react-dom"</span><span class="s4">:</span><span class="s2"> </span><span class="s5">"^18.2.0"</span><span class="s4">,</span></p>
+<p class="p2"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s3">"vite"</span><span class="s4">:</span><span class="s2"> </span><span class="s1">"^5.1.4"</span><span class="s4">,</span></p>
+<p class="p3"><span class="s2"><span class="Apple-converted-space">    </span></span><span class="s1">"@vitejs/plugin-react"</span><span class="s4">:</span><span class="s2"> </span><span class="s5">"^4.2.1"</span></p>
 <p class="p4"><span class="s1"><span class="Apple-converted-space">  </span></span><span class="s4">}</span></p>
 <p class="p1"><span class="s1">}</span></p>
 </body>
